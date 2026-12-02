@@ -1,54 +1,75 @@
-<h1>Hi, I'm Mani! <br/><a href="https://github.com/joshmadakor1">Digital Designer</a>, <a href="https://www.linkedin.com/in/joshmadakor/">Cybersecurity Professional</a>, <a href="https://www.youtube.com/c/joshmadakor">AI researcher</a></h1>
+# Hi, I'm Mani 👋
 
-<h2>👨‍💻 Cyber Security Projects:</h2>
+**Cyber security graduate (RMIT University) · Melbourne, Australia**
 
-- <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
-  - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
-- <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
+I came to cyber security from digital design. Design taught me to think about how people actually use systems; security taught me how those systems break. I now spend most of my time building labs, breaking things on purpose, and writing up what I find in plain English.
 
-<h2>📺 Popular YouTube Videos</h2>
+🔭 **Currently:** Google Cybersecurity Certificate → CompTIA Security+ (SY0-701) · practising on TryHackMe and Hack The Box
 
-- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
-- [A Day in the Life of a Cybersecurity Anayst](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [How to Create a KeyLogger (C#)](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [Ransomware Demonstration (C#)](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Is WGU Legit?](https://www.youtube.com/watch?v=E2MwRWxDBkA)
+🎯 **Looking for:** entry-level security roles (SOC, security analyst, associate security engineer)
 
-<h2> 🤳 Connect with me:</h2>
+🌐 **Lab write-ups:** [lab.maninejad.com](https://lab.maninejad.com/)
 
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+---
 
-[twitter]: https://twitter.com/joshmadakor
-[youtube]: https://www.youtube.com/c/joshmadakor
-[instagram]: https://www.instagram.com/joshmadakor/
-[linkedin]: https://linkedin.com/in/joshmadakor
+## 🛡️ What I work with
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Area | Tools and skills |
+|---|---|
+| Offensive / pentesting | Kali Linux, Nmap, Metasploit, Wireshark, DVWA, TryHackMe, Hack The Box |
+| Network security | Cisco Packet Tracer, ASA 5505 firewalls, zone-based firewalls, IPS, site-to-site IPsec VPN, VLANs, SSH hardening |
+| Detection and monitoring | Splunk (SPL, indexes, knowledge objects) |
+| Cloud and identity | AWS lab environment, Active Directory lab |
+| Scripting | Python (network tooling, automation), Bash, Git / GitHub |
+| Governance and frameworks | ASD Essential Eight, ISM, NIST CSF, risk assessment, incident response planning, policy compliance analysis |
+| Web | WordPress, WooCommerce, Stripe and Zeller payment integrations (freelance) |
+| Infrastructure | VirtualBox, Incus containers, Ollama (local LLM inference) |
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Projects and labs
+
+### Kali → Metasploitable penetration test
+Full attack chain against a deliberately vulnerable host: reconnaissance with Nmap, traffic analysis in Wireshark, Telnet exploitation, DVWA web vulnerabilities, and the vsftpd 2.3.4 backdoor via Metasploit. Findings written up as a pentest report with risk ratings and remediation.
+
+### Secure network perimeter (Cisco Packet Tracer)
+Designed and documented a three-site enterprise perimeter: routers, switches and an ASA 5505 with NAT and DHCP, a zone-based firewall and IPS on the branch router, and a site-to-site IPsec VPN. Tested it with a Telnet brute-force attempt, a ping flood caught by IPS, and VPN encryption checks.
+
+### [Active-Directory-Lab](https://github.com/maninejad/Active-Directory-Lab)
+Home Active Directory environment for practising identity administration and attack/defence scenarios.
+
+### [aws-cyber-lab](https://github.com/maninejad/aws-cyber-lab)
+Cloud security lab on AWS.
+
+### [hermes-agent-docs](https://github.com/maninejad/hermes-agent-docs)
+Documentation for a self-hosted AI agent running in an Incus container on a Kali VM with local LLM inference (Ollama): architecture, environment, session log and runbook.
+
+### Security plan aligned to the ASD Essential Eight
+Security plan for a fictional organisation covering risk management, incident response, third-party vendor assessment and Essential Eight maturity.
+
+### Threat analysis and compliance
+Threat landscape analysis (ransomware, AI-powered phishing, supply chain attacks, nation-state actors) and a compliance comparison of two organisations' IT security policies.
+
+### Python network tooling
+Small scripts for network checks: ping sweeps (subprocess, ping3), hostname checks and conditional automation.
+
+---
+
+## 🏁 Practice and CTFs
+
+- **TryHackMe** and **Hack The Box:** regular practice on offensive and defensive rooms
+- CTF: [invisible-ink](https://github.com/maninejad/invisible-ink)
+
+---
+
+## 📜 Education and certifications
+
+- **Cyber Security, RMIT University** (graduated 2026)
+- **Google Cybersecurity Professional Certificate** (in progress)
+- **CompTIA Security+ SY0-701** (in progress)
+
+---
+
+## 📫 Contact
+
+- Website: [lab.maninejad.com](https://lab.maninejad.com/)
