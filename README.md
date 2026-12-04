@@ -2,7 +2,7 @@
 
 **Cyber security graduate (RMIT University) · Melbourne, Australia**
 
-I came to cyber security from digital design. Design taught me to think about how people actually use systems; security taught me how those systems break. I now spend most of my time building labs, breaking things on purpose, and writing up what I find in plain English.
+I came to cyber security from digital design. Design taught me to think about how people actually use systems; security taught me how those systems break. I now spend most of my time building labs, breaking things on purpose, use AI agent to understand how they break into systems.
 
 🔭 **Currently:** Google Cybersecurity Certificate → CompTIA Security+ (SY0-701) · practising on TryHackMe and Hack The Box
 
